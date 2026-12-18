@@ -50,11 +50,12 @@ I tested the auto-booking rules with the hosted handler in an offline harness. T
 
 ## Experience
 
+- **Neume Digital** · n8n Automation Intern. Built the RenewGuard AI workflow and wrote JavaScript to check contract deadlines and invoice discrepancies. Contributed to the wider application with the team.
 - **Pantech Prolabs India** · Full-stack development intern. Connected React forms to PostgreSQL through REST APIs.
-- **Trioclust** · Business analyst intern. Analysed market research in Excel and documented stakeholder requirements.
-- **Devothon 2025** · Second place.
+- **Trioclust** · Business Development Representative (July–August 2024). Analysed market research in Excel and documented stakeholder requirements.
+- **Devothon 2025** · First runner-up with SMARTWASTE among more than 150 teams across Maharashtra.
 
-**Tools I use** · Python, SQL, PostgreSQL, React, TypeScript, Android, TensorFlow Lite and n8n.
+**Tools I use** · Python, SQL, PostgreSQL, JavaScript, React, TypeScript, Android, TensorFlow Lite and n8n.
 
 ---
 
