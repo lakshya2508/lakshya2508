@@ -1,24 +1,27 @@
 # Lakshya Rupesh Kucheriya
 
-I build software for analysing video, financial data and legal documents. I’m a final-year Information Technology student at Sipna College of Engineering & Technology, Amravati, graduating in 2027.
+**Software engineering · Computer vision · Data science**  
+B.E. Information Technology, Sipna College of Engineering & Technology · Class of 2027
 
-**Open to internships and graduate roles in software engineering and data science.** [Connect on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+I build Android and web applications. I’m looking for internships and graduate roles where I can work on software that turns video or data into useful decisions.
 
-## What I’m working on
+[Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/) · [Explore Vakil AI](https://github.com/lakshya2508/Vakil_AI) · [Explore ai.finance](https://github.com/lakshya2508/cfo)
 
-### PitchTrace · Computer vision on Android
+## Selected work
 
-Can a phone behind the bowler help a cricketer review each delivery? I built a detector that ranks possible ball locations and filters them using size and motion. I also integrated MoveNet with TensorFlow Lite to analyse player movement on the device.
+| Project | Problem | Engineering approach |
+| --- | --- | --- |
+| PitchTrace | Where is the cricket ball in a crowded frame? | Rank candidate regions with a neural network, then check size and motion. |
+| [Vakil AI](https://github.com/lakshya2508/Vakil_AI) | How can a reader check a generated legal summary? | Pair structured summaries with access to India Code and Supreme Court judgments. |
+| [ai.finance](https://github.com/lakshya2508/cfo) | Is trading volume unusual for this stock? | Compare each observation with the previous 20 periods using synthetic data for five stocks. |
 
-On **30 labelled still images**, the detector located the ball in 25, chose the wrong region in four and made no prediction in one. Tracking a full delivery remains an open problem. In three real cricket clips, the prototype recovered no complete ball paths.
+## Engineering note · PitchTrace
 
-### [Vakil AI](https://github.com/lakshya2508/Vakil_AI) · Legal research
+A detector can find a ball in one frame and still lose it during a delivery. I tested those two tasks separately.
 
-I built a web app that organises legal questions and AI responses into case summaries. Readers can check references through India Code and the Supreme Court judgments portal. I also tested how the Android version handles slow model loading and service outages.
-
-### [ai.finance](https://github.com/lakshya2508/cfo) · Time-series analysis
-
-I built charts for five Indian stocks using synthetic data. To show when trading activity looked unusual, I compared each volume observation with the previous 20 periods.
+- **Still images** — On 30 labelled images, the detector located the ball in 25, picked the wrong region in four and returned no prediction in one.
+- **Video** — Three real clips yielded no complete ball paths. The next test is to label consecutive frames and measure where the tracker loses the ball.
+- **Pose analysis** — I integrated MoveNet with TensorFlow Lite on Android. The app requires six usable readings across nine samples before reporting a motion metric.
 
 ## Experience
 
