@@ -13,6 +13,32 @@ I built separate Android apps for customers and drivers, a dispatch dashboard an
 
 **What if two drivers accept at the same time?** The backend processes dispatch changes one at a time and checks whether the offer is still available. This keeps one ride assigned to one driver. The trade-off is that other dispatch updates wait their turn, a limitation I’d measure before expanding the pilot.
 
+### How a booking moves through the pilot
+
+```mermaid
+flowchart TD
+  A[Customer Android app] --> B[Python booking API]
+  B --> C[(PostgreSQL)]
+  B --> D{Eligible driver?}
+  D -->|Yes| E[Driver Android app]
+  D -->|No| F[Reject acceptance]
+  E --> G[Arrival and pickup PIN]
+  G --> H[Trip completion]
+```
+
+### A dispatch test I ran
+
+I tested the auto-booking rules with the hosted handler in an offline harness. The test used simulated routing, in-memory storage and a two-kilometre fixture. It exercises a separate implementation from the Python and PostgreSQL pilot above.
+
+| Check | Observed result |
+| --- | --- |
+| Auto quote | ₹55 under the test tariff |
+| Bike driver attempts to accept the auto trip | No eligible offer and HTTP 409 on direct acceptance |
+| Eligible auto driver accepts and arrives | Customer state shows the assigned driver and pickup PIN |
+| Driver verifies the PIN and completes the ride | Customer history reports `completed` |
+
+**Next test:** interrupt connectivity just after a booking reaches the server. Check that reconnecting returns the same ride on both phones. The pilot source remains private. [Ask me for a walkthrough](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/).
+
 ## Other projects
 
 | Project | Problem | Engineering approach |
