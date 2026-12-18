@@ -1,3 +1,38 @@
+# Lakshya Rupesh Kucheriya
+
+I build software for analysing video, financial data and legal documents. I’m a final-year Information Technology student at Sipna College of Engineering & Technology, Amravati, graduating in 2027.
+
+**Open to internships and graduate roles in software engineering and data science.** [Connect on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+
+## What I’m working on
+
+### PitchTrace · Computer vision on Android
+
+Can a phone behind the bowler help a cricketer review each delivery? I built a detector that ranks possible ball locations and filters them using size and motion. I also integrated MoveNet with TensorFlow Lite to analyse player movement on the device.
+
+On **30 labelled still images**, the detector located the ball in 25, chose the wrong region in four and made no prediction in one. Tracking a full delivery remains an open problem. In three real cricket clips, the prototype recovered no complete ball paths.
+
+### [Vakil AI](https://github.com/lakshya2508/Vakil_AI) · Legal research
+
+I built a web app that organises legal questions and AI responses into case summaries. Readers can check references through India Code and the Supreme Court judgments portal. I also tested how the Android version handles slow model loading and service outages.
+
+### [ai.finance](https://github.com/lakshya2508/cfo) · Time-series analysis
+
+I built charts for five Indian stocks using synthetic data. To show when trading activity looked unusual, I compared each volume observation with the previous 20 periods.
+
+## Experience
+
+- **Pantech Prolabs India** · Full-stack development intern. Connected React forms to PostgreSQL through REST APIs.
+- **Trioclust** · Business analyst intern. Analysed market research in Excel and documented stakeholder requirements.
+- **Devothon 2025** · Second place.
+
+**Tools I use** · Python, SQL, PostgreSQL, React, TypeScript, Android, TensorFlow Lite and n8n.
+
+---
+
+<details>
+<summary>Running the React app in this repository</summary>
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +103,5 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+</details>
