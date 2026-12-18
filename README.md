@@ -1,27 +1,26 @@
 # Lakshya Rupesh Kucheriya
 
-**Software engineering · Computer vision · Data science**  
+**Software engineering · Android · Python · PostgreSQL**  
 B.E. Information Technology, Sipna College of Engineering & Technology · Class of 2027
 
-I build Android and web applications. I’m looking for internships and graduate roles where I can work on software that turns video or data into useful decisions.
+I’m building **Zwing**, a local ride-booking pilot for Wani, Maharashtra. I’m open to software engineering internships and graduate roles. [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
 
-[Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/) · [Explore Vakil AI](https://github.com/lakshya2508/Vakil_AI) · [Explore ai.finance](https://github.com/lakshya2508/cfo)
+## Zwing · From booking to dispatch
 
-## Selected work
+I built separate Android apps for customers and drivers, a dispatch dashboard and a Python backend backed by PostgreSQL. Two questions shaped the booking flow.
+
+**What if the rider taps twice after a slow response?** The server uses a unique key for each booking request from a rider. Retrying the same request lets the app recover the booking without creating a second ride.
+
+**What if two drivers accept at the same time?** The backend processes dispatch changes one at a time and checks whether the offer is still available. This keeps one ride assigned to one driver. The trade-off is that other dispatch updates wait their turn, a limitation I’d measure before expanding the pilot.
+
+## Other projects
 
 | Project | Problem | Engineering approach |
 | --- | --- | --- |
-| PitchTrace | Where is the cricket ball in a crowded frame? | Rank candidate regions with a neural network, then check size and motion. |
+| RenewGuard AI | When does a contract need attention? | Separate the notice deadline from expiry and compare sample invoices with contract limits in n8n. |
 | [Vakil AI](https://github.com/lakshya2508/Vakil_AI) | How can a reader check a generated legal summary? | Pair structured summaries with access to India Code and Supreme Court judgments. |
+| PitchTrace | Can a phone locate a cricket ball? | The prototype located it in 25 of 30 labelled still images. Continuous tracking remains experimental. |
 | [ai.finance](https://github.com/lakshya2508/cfo) | Is trading volume unusual for this stock? | Compare each observation with the previous 20 periods using synthetic data for five stocks. |
-
-## Engineering note · PitchTrace
-
-A detector can find a ball in one frame and still lose it during a delivery. I tested those two tasks separately.
-
-- **Still images** — On 30 labelled images, the detector located the ball in 25, picked the wrong region in four and returned no prediction in one.
-- **Video** — Three real clips yielded no complete ball paths. The next test is to label consecutive frames and measure where the tracker loses the ball.
-- **Pose analysis** — I integrated MoveNet with TensorFlow Lite on Android. The app requires six usable readings across nine samples before reporting a motion metric.
 
 ## Experience
 
