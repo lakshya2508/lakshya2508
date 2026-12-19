@@ -9,6 +9,10 @@ I build Android apps and Python backends. My main project is **Zwing**, a ride-b
 
 The demo shows the rider and driver interfaces with simulated trip data. The pilot source is private.
 
+## Applied machine learning · Handwritten digits
+
+**[What does a one-pixel shift cost a classifier?](https://github.com/lakshya2508/lakshya2508/tree/main/digit-shift)** Training with translations improved shifted-image accuracy from **41.32% to 74.58%**, but clean accuracy fell from **95.56% to 88.89%**. The study includes a baseline, per-digit errors and a paired bootstrap confidence interval.
+
 ## Code you can run
 
 | Project | Engineering question | Open the tests |
