@@ -5,7 +5,7 @@ B.E. Information Technology, Sipna College of Engineering & Technology · Gradua
 
 I build Android apps and Python backends. My main project is **Zwing**, a ride-booking pilot for my hometown of Wani, Maharashtra. I’m looking for software engineering internships and graduate roles.
 
-**[Watch the 60-second Zwing demo](https://www.linkedin.com/feed/update/urn:li:activity:7539609403608563712/)** · [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+**[Read the Zwing case study](https://github.com/lakshya2508/lakshya2508/tree/main/zwing)** · [Watch the 60-second Zwing demo](https://www.linkedin.com/feed/update/urn:li:activity:7539609403608563712/) · [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
 
 The demo shows the rider and driver interfaces with simulated trip data. The pilot source is private.
 
@@ -26,18 +26,7 @@ I built separate Android apps for customers and drivers, a dispatch dashboard an
 
 **What if two drivers accept at the same time?** The backend processes dispatch changes one at a time and checks whether the offer is still available. This keeps one ride assigned to one driver. The trade-off is that other dispatch updates wait their turn, a limitation I’d measure before expanding the pilot.
 
-### How a booking moves through the pilot
-
-```mermaid
-flowchart TD
-  A[Customer Android app] --> B[Python booking API]
-  B --> C[(PostgreSQL)]
-  B --> D{Eligible driver?}
-  D -->|Yes| E[Driver Android app]
-  D -->|No| F[Reject acceptance]
-  E --> G[Arrival and pickup PIN]
-  G --> H[Trip completion]
-```
+**[Run the dispatch experiment](https://github.com/lakshya2508/lakshya2508/blob/main/zwing/dispatch_demo.py)** · In 100 local SQLite simulations, two drivers competed for each ride. Exactly one won every time. [See the pilot architecture, trade-offs and fare projections](https://github.com/lakshya2508/lakshya2508/tree/main/zwing).
 
 ### A dispatch test I ran
 
