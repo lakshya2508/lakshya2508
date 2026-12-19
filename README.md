@@ -13,6 +13,8 @@ The demo shows the rider and driver interfaces with simulated trip data. The pil
 
 | Project | Engineering question | Open the tests |
 | --- | --- | --- |
+| [ai.finance](https://github.com/lakshya2508/cfo) · Python | Why can the same volume spike measure 3.00× or 2.73×? | [Six volume tests](https://github.com/lakshya2508/cfo/blob/master/apps/api/tests/test_volume_baselines.py) |
+| [Vakil AI](https://github.com/lakshya2508/Vakil_AI) · TypeScript | How does the API limit requests independently for each client? | [Four rate limiter tests](https://github.com/lakshya2508/Vakil_AI/blob/main/checks/rate-limit.test.mjs) |
 
 Both READMEs include commands to run these checks without API keys or a database.
 
