@@ -1,13 +1,24 @@
 # Lakshya Rupesh Kucheriya
 
 **Software engineering · Android · Python · PostgreSQL**  
-B.E. Information Technology, Sipna College of Engineering & Technology · Class of 2027
+B.E. Information Technology, Sipna College of Engineering & Technology · Graduating June 2027
 
-I’m building **Zwing**, a local ride-booking pilot for Wani, Maharashtra. I’m open to software engineering internships and graduate roles. [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+I build Android apps and Python backends. My main project is **Zwing**, a ride-booking pilot for my hometown of Wani, Maharashtra. I’m looking for software engineering internships and graduate roles.
+
+**[Watch the 60-second Zwing demo](https://www.linkedin.com/feed/update/urn:li:activity:7539609403608563712/)** · [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+
+The demo shows the rider and driver interfaces with simulated trip data. The pilot source is private.
+
+## Code you can run
+
+| Project | Engineering question | Open the tests |
+| --- | --- | --- |
+
+Both READMEs include commands to run these checks without API keys or a database.
 
 ## Zwing · From booking to dispatch
 
-I built separate Android apps for customers and drivers, a dispatch dashboard and a Python backend backed by PostgreSQL. Two questions shaped the booking flow.
+I built separate Android apps for customers and drivers, a dispatch dashboard and a Python API with PostgreSQL. Two questions shaped the booking flow.
 
 **What if the rider taps twice after a slow response?** The server uses a unique key for each booking request from a rider. Retrying the same request lets the app recover the booking without creating a second ride.
 
@@ -37,16 +48,14 @@ I tested the auto-booking rules with the hosted handler in an offline harness. T
 | Eligible auto driver accepts and arrives | Customer state shows the assigned driver and pickup PIN |
 | Driver verifies the PIN and completes the ride | Customer history reports `completed` |
 
-**Next test:** interrupt connectivity just after a booking reaches the server. Check that reconnecting returns the same ride on both phones. The pilot source remains private. [Ask me for a walkthrough](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/).
+**Next test:** interrupt connectivity just after a booking reaches the server. Check that reconnecting returns the same ride on both phones. [Ask me for a walkthrough](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/).
 
 ## Other projects
 
 | Project | Problem | Engineering approach |
 | --- | --- | --- |
 | RenewGuard AI | When does a contract need attention? | Separate the notice deadline from expiry and compare sample invoices with contract limits in n8n. |
-| [Vakil AI](https://github.com/lakshya2508/Vakil_AI) | How can a reader check a generated legal summary? | Pair structured summaries with access to India Code and Supreme Court judgments. |
 | PitchTrace | Can a phone locate a cricket ball? | The prototype located it in 25 of 30 labelled still images. Continuous tracking remains experimental. |
-| [ai.finance](https://github.com/lakshya2508/cfo) | Is trading volume unusual for this stock? | Compare each observation with the previous 20 periods using synthetic data for five stocks. |
 
 ## Experience
 
