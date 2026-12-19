@@ -54,6 +54,14 @@ The separate hosted 0.16 fare preview lets me compare proposed payouts while kee
 
 Pickup distance matters separately. A driver travelling over 4 km to collect a rider must explicitly confirm the offer. The preview freezes pickup distance at acceptance so later GPS updates cannot change that estimate. These figures exclude real vehicle costs and do not establish actual earnings.
 
+## How long does the fare calculation take?
+
+The Zwing 0.16 preview took **10.18 ms at the median and 11.50 ms at p95 per batch of 10,000 calculations** in one local run. The fare checks passed before timing.
+
+I loaded the private hosted handler in a Node.js 24.24.0 VM with server startup stubbed out. Each batch cycled through bike, auto and parcel using the same 5 km, 900 second, day 91 fixture and accumulated the resulting net payouts. I discarded one warm-up batch, timed 30 sequential batches with `performance.now()` and used the middle pair and 29th sorted sample.
+
+These timings isolate calculations on a fixed input. They exclude HTTP, routing, database access and contention. Hardware and runtime load can change the result. The next useful benchmark would measure simultaneous accept requests against a staging database.
+
 ## Next field test
 
 Interrupt the rider's connection after the server commits a booking. Reconnect and retry while two eligible drivers accept. Compare the ride ID on both sides, confirm that only one driver can start the trip and verify that the rider sees a single history entry.
