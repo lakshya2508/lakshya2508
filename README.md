@@ -45,6 +45,8 @@ I tested the auto-booking rules with the hosted handler in an offline harness. T
 
 **Next test:** interrupt connectivity just after a booking reaches the server. Check that reconnecting returns the same ride on both phones. [Ask me for a walkthrough](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/).
 
+**Coding practice** · [GeeksforGeeks](https://www.geeksforgeeks.org/user/lakshkuchewt9c/)
+
 ## Other projects
 
 | Project | Problem | Engineering approach |
