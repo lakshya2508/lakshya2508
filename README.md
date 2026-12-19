@@ -5,7 +5,7 @@ B.E. Information Technology, Sipna College of Engineering & Technology · Gradua
 
 I build Android apps and Python backends. My main project is **Zwing**, a ride-booking pilot for my hometown of Wani, Maharashtra. I’m looking for software engineering internships and graduate roles.
 
-**[Read the Zwing case study](https://github.com/lakshya2508/lakshya2508/tree/main/zwing)** · [Watch the 60-second Zwing demo](https://www.linkedin.com/feed/update/urn:li:activity:7539609403608563712/) · [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
+**[Portfolio & résumé](https://lakshya-kucheriya.lakshkucheriya2005.chatgpt.site)** · **[Read the Zwing case study](https://github.com/lakshya2508/lakshya2508/tree/main/zwing)** · [Watch the 60-second Zwing demo](https://www.linkedin.com/feed/update/urn:li:activity:7539609403608563712/) · [Message me on LinkedIn](https://www.linkedin.com/in/lakshya-kucheriya-55276025a/)
 
 The demo shows the rider and driver interfaces with simulated trip data. The pilot source is private.
 
